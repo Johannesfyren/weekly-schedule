@@ -3,6 +3,7 @@
     padding: 0;
     box-sizing: border-box;
     --board-background: linear-gradient(137deg, rgba(0, 114, 201, 1) 0%, rgb(67, 96, 180) 51%);
+    /* --board-background: linear-gradient(137deg, rgb(25, 40, 51) 0%, rgb(18, 23, 40) 51%); */
     --dimmed-textsize: #eaeaea;
     font-family: "Lato", sans-serif;
     color: white;

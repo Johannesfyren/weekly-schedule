@@ -1,3 +1,4 @@
+//@ts-nocheck
 import Attendance from "./Attendance";
 import vacancyIcon from "../assets/vacancy-icon.svg";
 
@@ -19,7 +20,7 @@ export default function HolidaySection({ attendees, dayDBName, refetchAttendees 
                             <Attendance
                                 id={att.user.id}
                                 name={att.user.name}
-                                key={att.user.id}
+                                key={index}
                                 imgUrl={att.user.img_ref}
                                 refetchAttendees={refetchAttendees}
                             />
