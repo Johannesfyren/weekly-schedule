@@ -1,4 +1,4 @@
-//import Snowfall from "react-snowfall";
+import Snowfall from "react-snowfall";
 //import { Fireworks } from "@fireworks-js/react";
 import Board from "./components/Board";
 import { ToastContainer } from "react-toastify";
@@ -7,7 +7,7 @@ import "./App.css";
 function App() {
     return (
         <>
-            {/* <Snowfall snowflakeCount={200} /> */}
+            <Snowfall snowflakeCount={200} />
             {/* <Fireworks
                 options={{
                     opacity: 0.5,
